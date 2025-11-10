@@ -1,0 +1,43 @@
+{
+  "hash": "7dd69eb4",
+  "configHash": "135df27c",
+  "lockfileHash": "69695412",
+  "browserHash": "627a4f0b",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "c56a91c4",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "fab4e081",
+      "needsInterop": true
+    },
+    "firebase/app": {
+      "src": "../../node_modules/firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "79c36f71",
+      "needsInterop": false
+    },
+    "firebase/functions": {
+      "src": "../../node_modules/firebase/functions/dist/esm/index.esm.js",
+      "file": "firebase_functions.js",
+      "fileHash": "44c9cc3b",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-JE4RKZ3F": {
+      "file": "chunk-JE4RKZ3F.js"
+    },
+    "chunk-BB3PWIXD": {
+      "file": "chunk-BB3PWIXD.js"
+    },
+    "chunk-BUSYA2B4": {
+      "file": "chunk-BUSYA2B4.js"
+    }
+  }
+}
